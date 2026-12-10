@@ -1,17 +1,6 @@
 /* PREVIX COMPUTER BASED TEST — interactive browser-only demo.
    Demo data is stored in localStorage. This is NOT secure authentication or production storage. */
-/* SUPABASE CONNECTION */
-
-const SUPABASE_URL = "https://ukjnuxddtetmycbzkmev.supabase.co";
-
-const SUPABASE_PUBLISHABLE_KEY =
-  "sb_publishable_F9R8Q7LfCuUCECfkE5m8BA_iACJ7QGW";
-
-const supabaseClient = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_PUBLISHABLE_KEY
-);
-   const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const KEY='previx_cbt_demo_v1';
 const levels=['JSS1','JSS2','JSS3','SS1','SS2','SS3'];
 const junior=['Mathematics','English Language','Basic Science','Basic Technology','Social Studies','Civic Education','Computer Studies','Business Studies','Agricultural Science','Home Economics','Physical and Health Education','Christian Religious Studies','Islamic Studies','Yoruba','French'];
